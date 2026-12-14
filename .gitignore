@@ -6,6 +6,10 @@ airbnb/dbt_internal_packages/
 archive
 dbt_dagster_project/tmp*
 airbnb/profiles.yml
+airbnb/profiles.yml.backup
+*.pem
+*.p8
+*.key
 airbnb/.env
 .env
 
